@@ -21,6 +21,7 @@ source = { editable = "." }
 dependencies = [
     { name = "fastmcp" },
     { name = "pyail" },
+    { name = "pydantic" },
     { name = "requests" },
 ]
 
@@ -33,6 +34,7 @@ dev = [
 requires-dist = [
     { name = "fastmcp", specifier = ">=3,<4" },
     { name = "pyail", specifier = ">=0.0.19,<0.1" },
+    { name = "pydantic", specifier = ">=2,<3" },
     { name = "requests", specifier = ">=2.32.5,<3" },
 ]
 
