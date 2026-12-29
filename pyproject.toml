@@ -1,0 +1,30 @@
+[project]
+name = "ail-mcp"
+version = "0.1.0.dev0"
+description = "Model Context Protocol server for the AIL Framework REST API"
+readme = "README.md"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=3,<4",
+    "pyail>=0.0.19,<0.1",
+    "requests>=2.32.5,<3",
+]
+
+[project.urls]
+Repository = "https://github.com/ail-project/ail-mcp"
+
+[project.scripts]
+ail-mcp = "ail_mcp.server:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
